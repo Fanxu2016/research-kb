@@ -6,8 +6,8 @@
 - **年份**: 2021
 - **卷期**: 22(16):8489
 - **第一作者**: Tripathi, D.M.
-- **通讯作者**: Sarin, S.K. (Institute of Liver and Biliary Sciences, India)
-- **全部作者**: Tripathi DM, Rohilla S, Kumar I, Kumar A, Senyal H, Jangra P, Rohilla P, Kumar V, Nagar VGM, Bhatt S, Pai R, Ramakrishna S, Sarin SK, Singh SK
+- **通讯作者**: Kaur, S. (Institute of Liver and Biliary Sciences, India)
+- **全部作者**: Tripathi DM, Rohilla S, Kaur I, Siddiqui H, Rawal P, Juneja P, Kumar V, Kumari A, Naidu VGM, Ramakrishna S, Banerjee S, Puria R, Sarin SK, Kaur S
 - **文章类型**: Primary Research (原创研究)
 - **Received**: 2021-04-14; **Accepted**: 2021-05-19; **Collection**: 2021-08
 

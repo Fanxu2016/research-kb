@@ -2,7 +2,7 @@
 doi: 10.3390/ijms22168489
 journal: Int J Mol Sci
 year: 2021
-authors: Tripathi DM, Rohilla S, Kumar I, Kumar A, Senyal H, Jangra P, Rohilla P, Kumar V, Nagar VGM, Bhatt S, Pai R, Ramakrishna S, Sarin SK, Singh SK
+authors: Tripathi DM, Rohilla S, Kaur I, Siddiqui H, Rawal P, Juneja P, Kumar V, Kumari A, Naidu VGM, Ramakrishna S, Banerjee S, Puria R, Sarin SK, Kaur S
 article_type: Primary Research
 status: 精读
 ingested: 2026-12-16
