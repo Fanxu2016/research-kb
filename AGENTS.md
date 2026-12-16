@@ -17,7 +17,7 @@
 2. 用 scientific-paper-reader-pro 精读，按 templates/paper-note.md 生成 wiki/papers/ 文献页。
 3. 提取概念：查 wiki/concepts/ 已有页，有则追加证据条目（结论+DOI+日期+图表锚点），无则按 templates/concept.md 新建。
 4. 文献页与概念页双向 wikilink；更新 index.md；log.md 追加一条入库记录。
-5. git add + commit。
+5. git add + commit + push（远程 origin=github.com/Fanxu2016/research-kb 私有仓库，只同步 wiki 层，raw/ 已 gitignore）。
 
 ## 查询（query）
 先检索 wiki/，沿双链回溯 raw/ 原文核对，回答标注引用路径（文献页+概念页+原文锚点），
