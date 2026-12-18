@@ -38,3 +38,6 @@
 ## 体检（lint）
 查：失效链接、孤立概念页（无文献引用）、无锚点结论、过期/被推翻条目、概念重复候选。
 只报告不自动合并，候选写入所属子库 log.md「待确认」。
+
+## Gap/假设节点（2026-12-18）
+- find-research-gap 技能精读文献自动入库本库对应子库；阶段3确认 gap 生成 wiki/gaps/ 页、科学问题生成 wiki/hypotheses/ 页（模板 templates/gap.md、templates/hypothesis.md），以 wikilink 连支撑文献/概念/所答 gap，使图谱呈现 文献簇→gap→假设 链。无文献链接的孤立 gap 视为伪 gap 警告。
