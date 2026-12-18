@@ -19,6 +19,18 @@ created: 2026-12-18
 - 2026-12-18 | DOI:10.1111/imr.13201 | Cheon 2023 Immunol Rev | T_RM1/T_RM2亚群概念（肺）
 - 2026-12-18 | DOI:10.1101/cshperspect.a038117 | Dijkgraaf 2021 CSH Perspect | "heightened capacity" model；标记局限性
 - 2026-12-18 | DOI:10.1002/mco2.70053 | Xie 2025 MedComm | Table 1标志系统；治疗策略三类
+- 2026-12-19 | DOI:10.1126/sciimmunol.add8454 | Tieu 2024 Sci Immunol **[可用·原创]** | Trm维持需cognate antigen + IL-15 transpresentation（non-redundant）；TCR affinity梯度影响Trm数量；anti-CD122阻断Trm维持阻止慢性排斥（肾移植，跨器官类比）
+- 2026-12-19 | DOI:10.1097/HC9.0000000000000967 | Zhong 2026 Hepatol Commun **[可用·原创]** | AH中CD8 Trm为肝内最丰富CD8亚群（~30% total T，人AH ~50% liver T）；高度活化/cytotoxicity；IL-15为top upstream regulator
+- 2026-12-19 | DOI:10.1084/jem.20200050 | Pallett 2020 JEM **[可用·原创]** | 人肝Trm extreme longevity（donor-derived >11年）；Trm不egress入肝静脉/门静脉→tissue sequestration；recipient T可replenish+获CD69/CD103→肝微环境imprint驻留
+- 2026-12-19 | DOI:10.1136/gutjnl-2020-323771 | Wiggins 2021 Gut **[可用·原创]** | CD4+ Trm系统定义：CD69HI=驻留（CXCR6+CD49a+S1PR1-PD-1+），CD69INT=可再循环；CD69HI生成需超越上皮的肝微环境信号
+- 2026-12-19 | DOI:10.1002/hep.31739 | You 2021 Hepatology **[降权·原创]** | AIH肝内CD69+CD103+CD8+ Trm扩增与炎症/纤维化正相关（r=0.7022/0.5332）；方向性可支撑，机制链须独立复核
+- 2026-12-19 | DOI:10.1111/liv.70897 | Stary 2026 Liver Int **[降权·原创]** | 独立团队复现AIH Trm-纤维化关联；IFN-γ主导；区室化
+- 2026-12-19 | DOI:10.1016/j.jhep.2025.06.037 | Pu 2025 J Hepatol **[降权·原创]** | PBC中CCR5+CD69+CD4+ Trm细胞毒性致胆管损伤（B细胞-IL-15Rα驱动）；机制链n=3-5待复现
+- 2026-12-19 | DOI:10.1146/annurev-immunol-101320-020220 | Christo 2024 Annu Rev Immunol **[可用·综述]** | 肝Trm使用LFA-1（非CD103）retention；FABP1 isoform组织特异性；NASH IL-15R blockade→Trm消除+纤维化缓解；IL-15/TGF-β下调S1PR1/S1PR5
+- 2026-12-19 | DOI:10.1002/mco2.70838 | Ai 2026 MedComm **[可用·综述]** | CD8 Trm dual function；AIH/PBC中"abnormally enriched hepatic TRM"介导组织损伤；FABP1 liver Trm dominant；ICB靶向Trm策略
+- 2026-12-19 | DOI:10.1093/oxfimm/iqae006 | Iijima 2024 Oxford Open Immunol **[可用·综述]** | cognate vs non-cognate活化分流；cytokine combinations（IL-2/IL-7/IL-12/IL-15/IL-18）驱动bystander
+- 2026-12-19 | DOI:10.1002/mco2.70132 | Xu 2025 MedComm **[可用·综述]** | Trm分化common features + tissue-specific characteristics；保护vs自身免疫风险dual role
+- 2026-12-19 | DOI:10.1016/j.jare.2025.03.021 | Yan 2026 J Adv Res **[可用·综述·跨器官]** | 肠TrM空间异质性+年龄动态；TGF-β/IFN-β/IL-12发育信号（IFN-β/IL-12在肝Trm为明确gap）
 
 ## 关系网络
 - 上游信号：[[IL-15]]（存活/维持/旁观活化）、[[TGF-β-liver-trm]]（分化诱导/CD103）、TCR-MHC（抗原依赖）
@@ -31,5 +43,8 @@ created: 2026-12-18
 ## 分歧与待核实
 - 人鼠CD103差异：人肝12.4%表达CD103 vs 小鼠不表达（Han&Shin 2025）
 - TGF-β人鼠功能差异：人肝Trm需TGF-β，小鼠constitutive TGF-β信号不加速肝Trm发育（Li 2022）
-- CD103-亚群是否真正可再循环（Bartsch 2020 vs Dijkgraaf 2021标记局限性讨论）
+- CD103-亚群是否真正可再循环（Bartsch 2020 vs Dijkgraaf 2021标记局限性讨论）→**Wiggins 2021以CD69INT（CX3CR1+S1PR1+）定义可再循环CD4+ T，CD69HI为真正驻留**
 - T_RM1/T_RM2概念是否适用于肝（Cheon 2023仅肺验证）
+- **肝Trm retention机制**：LFA-1（Christo 2024）vs CD103-E-cadherin（D1/D2在AIH中CD103+扩增）——AILD中是否发生retention机制转换？
+- **Trm extreme longevity**（Pallett 2020: donor Trm >11年）→AILD中Trm持续驱动慢性炎症/纤维化的时间基础
+- **cognate antigen + IL-15 transpresentation non-redundant**（Tieu 2024肾移植）→AILD中Trm维持是否同样依赖？anti-CD122可行性？

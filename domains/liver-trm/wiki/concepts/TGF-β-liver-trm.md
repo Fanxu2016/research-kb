@@ -16,6 +16,9 @@ TGF-β是Trm分化的必需细胞因子，诱导CD103表达（Smad2/3+NFAT-1→I
 - 2026-12-18 | DOI:10.1016/j.jhepr.2023.100812 | Ibidapo-Obe 2023 | IL-15/TGF-β维持AIH Trm（proximity证实）
 - 2026-12-18 | DOI:10.1126/sciadv.abo5871 | Yenyuwadee 2022 | TGF-β induce CD103（Smad2/3+NFAT-1）
 - 2026-12-18 | DOI:10.1111/imr.13201 | Cheon 2023 | aging→TGF-β升高→Trm增加→病理风险（肺）
+- 2026-12-19 | DOI:10.1002/hep.31739 | You 2021 Hepatology **[降权·原创]** | AIH肝内TGF-β在炎症细胞上表达升高（IHC n=24子集）；TGF-β-CD103边缘相关r=0.4088 p=0.0473（多重比较下脆弱）；E-cadherin广泛表达参与Trm定位。降权：子集选择未交代、多重未控
+- 2026-12-19 | DOI:10.1146/annurev-immunol-101320-020220 | Christo 2024 Annu Rev Immunol **[可用·综述]** | IL-15+TGF-β协同下调S1PR1/S1PR5→阻止Trm egress（分子机制扩展）
+- 2026-12-19 | DOI:10.1002/mco2.70838 | Ai 2026 MedComm **[可用·综述]** | hepatic tissues中TGF-β-deficient microenvironments→decreased CD103+CD69- Trm；Runx3→CD103 via TGF-β；TGF-β→CD103/CD49a/E-cadherin
 
 ## 关系网络
 - 诱导[[CD69-CD103]]中的CD103表达
@@ -26,4 +29,6 @@ TGF-β是Trm分化的必需细胞因子，诱导CD103表达（Smad2/3+NFAT-1→I
 ## 分歧与待核实
 - 人鼠TGF-β功能差异如何影响Trm分化结论的转化（D方向核心问题）
 - AILD中TGF-β水平变化（纤维化进程）是否驱动Trm病理积聚（E方向候选机制）
+- **TGF-β-deficient microenvironments→CD103+CD69- Trm decrease**（Ai 2026综述）→AILD中肝微环境TGF-β信号的区域差异是否解释Trm空间分布？
+- IL-15+TGF-β协同下调S1PR1/S1PR5（Christo 2024）→AILD中该轴是否异常上调导致Trm过度retention
 - **概念合并候选**：immune-liver子库已有TGF-β概念页（NASH语境），本页为Trm语境。同一实体，提议晋升_shared/concepts/后合并，待用户确认（见log.md）。
