@@ -12,7 +12,7 @@ tags: [RUNX1, LSEC, NASH, 免疫细胞浸润, VEGFR3, ICAM1, VCAM1, 纳米载体
 # Immunonano-Lipocarrier-Mediated Liver Sinusoidal Endothelial Cell-Specific RUNX1 Inhibition Impedes Immune Cell Infiltration and Hepatic Inflammation in Murine Model of NASH
 
 - **引用**: Tripathi DM et al. Int J Mol Sci. 2021;22(16):8489. doi:10.3390/ijms22168489
-- **原文**: [[raw/papers/Tripathi2021-RUNX1-LSEC-NASH/metadata]]
+- **原文**: [[domains/immune-liver/raw/papers/Tripathi2021-RUNX1-LSEC-NASH/metadata]]
 - **一句话结论**: 在 MCD 小鼠 NASH 模型中，LSEC 上 RUNX1 表达显著上调；用 VEGFR3 抗体靶向的 siRNA 纳米载体特异性敲低 LSEC RUNX1 后，LSEC 表面黏附分子 VCAM1/ICAM1 下降，肝内 T 细胞和单核/巨噬细胞浸润减少，肝组织炎症减轻。
 
 ## 六问

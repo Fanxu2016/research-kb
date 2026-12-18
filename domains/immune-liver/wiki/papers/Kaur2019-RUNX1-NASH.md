@@ -12,7 +12,7 @@ tags: [RUNX1, NASH, NAFLD, LSEC, HUVEC, 血管生成, CCL2, VCAM1, PECAM1, VEGF,
 # Increased Expression of RUNX1 in Liver Correlates with NASH Activity Score in Patients with Non-Alcoholic Steatohepatitis (NASH)
 
 - **引用**: Kaur S et al. Cells. 2019;8(10):1277. doi:10.3390/cells8101277
-- **原文**: [[raw/papers/Kaur2019-RUNX1-NASH/metadata]]
+- **原文**: [[domains/immune-liver/raw/papers/Kaur2019-RUNX1-NASH/metadata]]
 - **一句话结论**: 在人 NASH 肝组织中，RUNX1 mRNA 和蛋白表达显著升高，与 NASH 活动度评分（NAS）、炎症分级和纤维化评分正相关；体外实验表明脂肪变性肝细胞释放的 VEGF 和 TGF-β 诱导内皮细胞 RUNX1 表达，RUNX1 进而上调黏附分子（VCAM1、PECAM1）和趋化因子 CCL2 并增强血管生成能力。
 
 ## 六问

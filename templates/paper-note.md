@@ -11,7 +11,7 @@ tags: []
 # 标题
 
 - **引用**：
-- **原文**：[[raw/papers/.../metadata]]
+- **原文**：[[domains/<slug>/raw/papers/.../metadata]]
 - **一句话结论**：
 
 ## 六问
