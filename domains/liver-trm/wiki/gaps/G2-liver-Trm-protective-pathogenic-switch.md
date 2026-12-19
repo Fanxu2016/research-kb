@@ -13,7 +13,7 @@ tags: [liver-Trm, protective, pathogenic, AILD, NASH-resolution, IL-15, TGF-β, 
 - NASH恢复期肝CD69+CD103-CD8+ Trm经IL-15维持，通过CCR5招募HSC并经FasL-Fas诱导HSC凋亡，促进纤维化消退（[[Koda2021-Trm-Fibrosis-NatCommun]] DOI:10.1038/s41467-021-24734-0）。
 - AIH/PBC中Trm驱动组织损伤（[[You2021-AIH-CD69CD103-Trm-Hepatology]] DOI:10.1002/hep.31739；[[Stary2026-AIH-Trm-Fibrosis-LiverInt]] DOI:10.1111/liv.70897；[[Pu2025-PBC-Bcell-IL15R-Trm-JHepatol]] DOI:10.1016/j.jhep.2025.06.037）——**降权证据**。
 - HCC中两个TA-TRM亚群功能分化：CD69+（cytotoxicity）vs CD103+（proliferation/CXCL13-Treg）（[[Park2025-HCC-Trm-CCS]] DOI:10.1186/s12964-025-02070-w）。
-- IRG1/itaconate可经JAK3/STAT3/P53诱导Trm凋亡（[[Zhou2024-IRG1-Itaconate-Trm-Apoptosis]] DOI:10.1007/s10495-024-01970-5）。
+- IRG1/itaconate可经JAK3/STAT3/P53诱导Trm凋亡（[[Zhou2024-IRG1-Itaconate-Trm-Apoptosis]] DOI:10.1007/s10495-024-01970-5）——**降权证据**（审计修正2026-12-19：通讯团队WB诚信瑕疵/itaconate靶点JAK1非JAK3/急性模型Trm身份不足），机制链不作gap前提，仅作候选通路。
 - CD8+ Trm具有dual function（保护vs病理）综述框架（[[Ai2026-CD8-Trm-HealthDisease-MedComm]] DOI:10.1002/mco2.70838）。
 
 ## 被阻断的判断
@@ -22,7 +22,7 @@ tags: [liver-Trm, protective, pathogenic, AILD, NASH-resolution, IL-15, TGF-β, 
 
 ## 竞争性解释
 1. **细胞内在程序决定**：TCR特异性或表观遗传程序决定Trm是保护性还是致病性。
-2. **微环境信号平衡决定**：IL-15高/TGF-β低/IRG1低→致病性；IL-15中/TGF-β高/IRG1高→保护性。
+2. **微环境信号平衡决定**：IL-15高/TGF-β低/IRG1低→致病性；IL-15中/TGF-β高/IRG1高→保护性。（IRG1-itaconate维度依据D4[降权]，仅作候选通路）
 3. **疾病阶段决定**：急性炎症期致病，resolution期保护；同一Trm克隆随阶段转换功能。
 - **区分证据**：同一患者治疗前后配对活检Trm表型+功能；体外细胞因子/代谢物重编程实验；单细胞水平TCR+转录组+功能联合。
 

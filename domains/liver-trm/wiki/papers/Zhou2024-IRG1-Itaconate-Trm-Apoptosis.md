@@ -7,7 +7,7 @@ article_type: Original
 status: 全文精读
 ingested: 2026-12-19
 tags: [liver-trm, AIH, CD69, CD103, IRG1, itaconate, JAK3, STAT3, P53, apoptosis, IL-15, TGF-β, ConA]
-integrity: 可用
+integrity: 降权
 ---
 
 # IRG1/Itaconate inhibits proliferation and promotes apoptosis of CD69+CD103+CD8+ tissue-resident memory T cells in autoimmune hepatitis by regulating the JAK3/STAT3/P53 signalling pathway
@@ -16,14 +16,35 @@ integrity: 可用
 - **原文**: [[raw/papers/Zhou2024-IRG1-Itaconate-Trm-Apoptosis/fulltext.pdf]]
 - **一句话结论**: 在ConA诱导的AIH小鼠中，IRG1/衣康酸通过抑制JAK3/STAT3/P53信号通路减少CD69+CD103+CD8+ Trm扩增并促进其凋亡，从而减轻肝损伤；体外TGF-β/IL-15诱导的CD8+ Trm中OI处理可降低p-JAK3/p-STAT3并上调P53、cleaved caspase3/PARP。
 
-## 诚信分级：可用
+## 诚信分级：降权（审计修正 2026-12-19）
+
+> **审计修正留痕**：本页原诚信分级为"可用"（2026-12-19初始五步筛查结论），现下调为"降权"。原"可用"判定不删，保留于下方；降权理由追加于后。
+
+### 原始"可用"判定（2026-12-19 初始五步筛查）
 - **外部记录**: Crossref注册正确，DOI 10.1007/s10495-024-01970-5；update-to/updated-by空；无撤稿/更正/关注声明；PMID待查。PubPeer被Cloudflare拦截未能检索（覆盖限度）。期刊Apoptosis为Springer旗下正规期刊（IF ~5.2），非掠夺性。
 - **图片筛查**: 对Fig.1-8（H&E、IHC、IF共染、WB、流式凋亡、RNA-seq热图/火山图、生存曲线、定量柱状图）以pdftoppm 150dpi渲染后目检。未发现同一图像/局部在不同条件间重复、翻转、裁剪复用；WB背景未见过曝抹除或条带拼接；IF各组视野组织结构互不相同；流式门控百分比与柱状图方向一致；定量图误差线标注为mean±SD。低分辨率目检不能排除所有修图，但无可见红旗信号。
 - **统计筛查**: 体内ConA/OI分组n=6（部分剂量探索n=5）；体外实验标注"three independent experiments"；使用Student's t-test或one-way ANOVA+Tukey's post-hoc；P<0.05显著。小鼠样本量偏小（模型常见），独立单位（细胞/小鼠）交代尚好；未见明显伪重复或检验误用信号。多重比较校正情况未明示（Tukey用于组间比较）。
 - **可复核性**: 抗体来源、试剂公司、仪器型号（iBright CL1000）已交代；qPCR引物序列给出。原始数据声明为"available from the corresponding author on reasonable request"——可复核性差，非公开仓库。无代码/流式门控原始文件链接。伦理批号仅写"approved by the Ethics Committee of Huazhong University of Science and Technology, China"，无具体编号。
 - **外部一致性**: 2024年新发表，独立团队复现待观察；IRG1/itaconate抗炎作用与本组先前4-OI减轻CCl4肝损伤研究（Li et al. 2021, Front Pharmacol）方向一致；JAK3/STAT3-P53作为增殖/凋亡轴与领域已知一致。
 - **覆盖限度**: PubPeer未能成功检索；未用ImageJ对WB条带做像素级比对；RNA-seq原始数据未公开存放信息。
-- **可用理由**: 无明显学术不端信号；方法基本可复现；核心结论（IRG1/itaconate→Trm凋亡↑、肝损伤↓）在体内外一致。样本量小和数据可得性差作为局限在矩阵中标注，不单独支撑关键前提。
+- **原始可用理由**: 无明显学术不端信号；方法基本可复现；核心结论（IRG1/itaconate→Trm凋亡↑、肝损伤↓）在体内外一致。样本量小和数据可得性差作为局限在矩阵中标注，不单独支撑关键前提。
+
+### 降权理由（审计修正 2026-12-19 追加）
+初始五步筛查未覆盖以下外部证据与机制审查项，经追加审查后认定D4不宜以"可用"单独支撑关键前提：
+
+- **(a) 通讯作者团队WB诚信瑕疵**：通讯作者陶凯雄（Tao K）、张鹏（Zhang P）团队2022年发表于 *Int J Biol Sci* 的论文经期刊发布正式更正（erratum DOI: 10.7150/ijbs.73868），更正内容涉及GAPDH内参WB条带误用与条带放错位置。该团队为D4通讯作者同一团队，D4核心机制验证依赖WB（p-JAK3/JAK3、p-STAT3/STAT3、P53、cleaved caspase3/PARP、BCL-2、IRG1、GAPDH），WB完整性可信度因此下调。
+- **(b) IRG1/itaconate→JAK3/STAT3/P53通路零件拼装**：文献将itaconate-JAK3-STAT3-P53串联为单一通路，但：
+  - itaconate实证的直接共价修饰靶点为**JAK1**（2022 *Cell Metab* 报道itaconate共价修饰JAK1残基），非JAK3；
+  - D4未提供itaconate与JAK3的近端靶点验证（如点击化学/ITAC探针/酶活体外验证），仅报告OI处理后p-JAK3↓的下游读数；
+  - STAT3→p53段无转录调控机制证据（STAT3已知可直接结合p53启动子促转录，但D4仅报告p-STAT3↓与P53↑的相关性，未做ChIP/报告基因验证通路因果）。
+  - 该通路为多零件拼装，非经单篇充分验证的完整机制链。
+- **(c) ConA急性模型不足以确立Trm身份**：D4采用ConA诱导急性肝炎模型（给药后数小时至数天），以CD69+CD103+CD8+界定Trm。但CD69是T细胞急性激活标志，急性炎症模型中CD69上调可能反映近期激活而非稳定组织驻留程序；无parabiosis/i.v. CD45 labeling驻留验证，CD69+CD103+在急性模型中不能等同于已确立的Trm身份。
+- **(d) 覆盖限度如实标注**：PubPeer对D4检索被Cloudflare拦截未查成；D4的WB条带未做像素级比对（ImageJ densitometry pixel-level comparison），仅150dpi渲染目检无可见红旗。
+
+### 降权处理方式
+- D4机制链（IRG1/itaconate→JAK3/STAT3/P53→Trm凋亡）**不作gap前提**；
+- D4仅作支持性证据（"IRG1/itaconate作为Trm负调控代谢信号的候选通路存在，但靶点与Trm身份确立有待验证"）；
+- 含/不含D4降权篇的敏感性说明见 stage3.md G2/H3 节。
 
 ## 六问
 ### 1. 作者想知道什么

@@ -11,7 +11,7 @@ tags: [liver-Trm, protective, pathogenic, IL-15, TGF-β, IRG1, itaconate, microe
 ## If-Then
 - **If** 肝Trm保护/病理角色切换由局部微环境中IL-15/TGF-β/IRG1-itaconate信号平衡决定，
 - **then** 在IL-15高/TGF-β低/IRG1低环境中Trm表现为致病性细胞毒性，而在IL-15中/TGF-β高/IRG1高环境中Trm促进组织修复（如HSC凋亡/纤维化消退），
-- **because** Koda 2021显示IL-15维持resolution期Trm（protective），Pu/Zhong显示IL-15驱动病理性Trm活化，Zhou 2024显示IRG1/itaconate诱导Trm凋亡。
+- **because** Koda 2021显示IL-15维持resolution期Trm（protective），Pu/Zhong显示IL-15驱动病理性Trm活化，Zhou 2024**[降权]**显示IRG1/itaconate诱导Trm凋亡（审计修正2026-12-19：通讯团队WB诚信瑕疵/itaconate靶点JAK1非JAK3/急性模型Trm身份不足；机制链不作gap前提，IRG1-itaconate维度仅作候选通路）。
 
 ## 所答 Gap
 - [[G2-liver-Trm-protective-pathogenic-switch]]

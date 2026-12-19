@@ -45,7 +45,7 @@ find-research-gap-coldstart 技能阶段1精读综述入库（11篇，R6标未�
 - [Li2026-Trm-Transplant-InflammRegen](wiki/papers/Li2026-Trm-Transplant-InflammRegen.md) — TRM在器官移植：供者-受者动力学；CCR8 targeting→limit肝Trm（doi:10.1186/s41232-026-00422-8）**[可用·综述]**
 - [Tian2025-Trm-Rheumatoid-Biomedicines](wiki/papers/Tian2025-Trm-Rheumatoid-Biomedicines.md) — TRM在风湿免疫病："lesion memory"驱动复发；JAK/IL-15/TGF-β靶向（doi:10.3390/biomedicines13122945）**[可用·综述]**
 - [Lan2025-Epigenetic-Trm-FrontImmunol](wiki/papers/Lan2025-Epigenetic-Trm-FrontImmunol.md) — TRM表观遗传调控：染色质/DNA甲基化/组蛋白/ncRNA；KLF2 vs BATF（doi:10.3389/fimmu.2025.1605972）**[可用·综述]**
-- [Zhou2024-IRG1-Itaconate-Trm-Apoptosis](wiki/papers/Zhou2024-IRG1-Itaconate-Trm-Apoptosis.md) — IRG1/衣康酸经JAK3/STAT3/P53抑制CD69+CD103+CD8+ Trm增殖并促凋亡，减轻ConA-AIH（doi:10.1007/s10495-024-01970-5）**[可用]**
+- [Zhou2024-IRG1-Itaconate-Trm-Apoptosis](wiki/papers/Zhou2024-IRG1-Itaconate-Trm-Apoptosis.md) — IRG1/衣康酸经JAK3/STAT3/P53抑制CD69+CD103+CD8+ Trm增殖并促凋亡，减轻ConA-AIH（doi:10.1007/s10495-024-01970-5）**[降权]**（审计修正2026-12-19：原[可用]，通讯团队WB诚信瑕疵/通路零件拼装/急性模型Trm身份不足）
 - ~~D4 错误记录已更正~~：此前曾误记为 DOI:10.1007/s00018-024-05410-6（Cell Mol Life Sci）并标为全文缺口；实际D4为Apoptosis DOI:10.1007/s10495-024-01970-5，全文已提交并精读入库
 
 ## 概念页

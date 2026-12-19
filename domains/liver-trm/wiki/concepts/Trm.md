@@ -39,7 +39,7 @@ created: 2026-12-18
 - 2026-12-19 | DOI:10.1186/s41232-026-00422-8 | Li 2026 Inflamm Regen **[可用·综述]** | TRM在器官移植中既驱动排斥又调节局部免疫平衡；donor-derived TRM persist long-term in graft（>10yr）；recipient-derived可从circulating precursors分化；肝移植CD8+ TRM维持排斥（CCR8 targeting→limit TRM）
 - 2026-12-19 | DOI:10.3390/biomedicines13122945 | Tian 2025 Biomedicines **[可用·综述]** | TRM在风湿免疫病中作为"lesion memory"驱动复发（RA: synovium TRM persist in remission→CCL5 recruit→flare）；AIH中hepatic CD8+ TRM丰度与疾病严重度正相关（引用You2021）；JAK/IL-17/IL-23/IL-15/TGF-β为治疗靶点
 - 2026-12-19 | DOI:10.3389/fimmu.2025.1605972 | Lan 2025 Front Immunol **[可用·综述]** | TRM表观遗传调控：染色质landscape与循环T显著不同（CD69/Nr4a1 accessible，Klf2/S1pr1 inaccessible）；7,150 DARs跨组织差异→组织微环境shapes chromatin；KLF2 represses residency genes，BATF enhances TRM-accessible loci；Hobit/Blimp1 establish residency epigenome
-- 2026-12-19 | DOI:10.1007/s10495-024-01970-5 | Zhou 2024 Apoptosis **[可用·原创]** | ConA-AIH小鼠中IRG1/衣康酸通过JAK3/STAT3/P53抑制CD69+CD103+CD8+ Trm增殖并促进其凋亡，从而减轻肝损伤；体外TGF-β/IL-15诱导的CD8+ Trm中OI降低p-JAK3/p-STAT3、上调P53/cleaved caspase3/PARP；IRG1-/-小鼠ConA后Trm增多、肝损伤更重（n=5-6小鼠，体外三次独立实验）
+- 2026-12-19 | DOI:10.1007/s10495-024-01970-5 | Zhou 2024 Apoptosis **[降权·原创]**（审计修正2026-12-19：原[可用·原创]，降权理由见文献页） | ConA-AIH小鼠中IRG1/衣康酸通过JAK3/STAT3/P53抑制CD69+CD103+CD8+ Trm增殖并促进其凋亡，从而减轻肝损伤；体外TGF-β/IL-15诱导的CD8+ Trm中OI降低p-JAK3/p-STAT3、上调P53/cleaved caspase3/PARP；IRG1-/-小鼠ConA后Trm增多、肝损伤更重（n=5-6小鼠，体外三次独立实验）。**降权**：通讯团队WB诚信瑕疵/itaconate靶点JAK1非JAK3无近端验证/ConA急性模型CD69+CD103+不能确立Trm身份/STAT3→p53无转录机制证据；机制链不作gap前提，仅作候选通路
 
 ## 关系网络
 - 上游信号：[[IL-15]]（存活/维持/旁观活化）、[[TGF-β-liver-trm]]（分化诱导/CD103）、TCR-MHC（抗原依赖）

@@ -10,8 +10,10 @@ tags: [liver-Trm, zonal-heterogeneity, hypoxia, HIF, zone-3, cytotoxicity, spati
 
 ## If-Then
 - **If** 肝小叶门脉-中央轴氧梯度塑造AILD Trm空间分布与活化状态，
-- **then** zone 3（低氧，~5-7% O₂）应较zone 1（常氧，~9-11% O₂）富集CD69+CD103-、高细胞毒性/高耗竭marker的Trm，且体外低氧重编程可复现该表型，
-- **because** Hasan 2021证明低氧+TGF-β协同诱导CD69+CD103-样Trm表型，且Mao 2026框架提示zone 3为衰老/代谢应激热点。
+- **then** zone 3（低氧，~5-7% O₂）应较zone 1（常氧，~9-11% O₂）富集CD69+CD103-、高细胞毒性/高耗竭marker的Trm，且体外低氧重编程可诱导Trm表型变化，
+- **because** Hasan 2021证明低氧+TGF-β协同诱导**CD69+CD103+** Trm表型（>5倍增加；低氧主诱导CD69，TGF-β1主诱导CD103），Mao 2026框架提示zone 3为衰老/代谢应激热点，而体内人肝Trm以CD69+CD103-为主（Christo 2024/Han 2025）。
+
+> **审计修正（2026-12-19）**：原because误将Hasan 2021诱导的表型写为"CD69+CD103-样"，实际为**CD69+CD103+**（核对原文）。H2预测zone 3富集CD69+CD103-的依据是**体内观察**（Christo 2024/Han 2025：人肝Trm dominantly CD103-），非Hasan体外结果。Hasan体外（低氧+TGF-β→CD69+CD103+）与体内（人肝Trm CD103-为主）存在张力，可能由肝微环境TGF-β浓度/其他retention机制（LFA-1）差异解释。H2核心判断（氧梯度塑造Trm空间分布）不受此修正影响；设计骨架中应同时检测CD103+/-亚群并解析TGF-β浓度依赖性。
 
 ## 所答 Gap
 - [[G3-AILD-Trm-zonal-hypoxia]]
