@@ -60,3 +60,15 @@
 - R10（Dijkgraaf 2021）：同 R1/R4，WebFetch 获取未保存
 - D4（Zhou 2024, DOI:10.1007/s00018-024-05410-6）：Springer paywall，fulltext2/中HTML预览页非全文——~~2026-12-19确认全文缺口~~。
 - **2026-12-19更正**: 上述D4 DOI记录有误。实际深读清单D4为Zhou P et al. 2024 Apoptosis DOI:10.1007/s10495-024-01970-5，全文PDF已由用户提交至submitted/D4-Zhou2024.pdf；已跑integrity-check（可用）并精读入库，wiki/papers/Zhou2024-IRG1-Itaconate-Trm-Apoptosis.md已创建。原`10.1007/s00018-024-05410-6`是另一篇Zhou 2024 Cell Mol Life Sci，与深读清单无关。
+
+## 阶段3完成记录（2026-12-19）
+
+- **输入**: 21篇核心深读清单（20篇已入库 + D4本次补齐）+ D6跨器官类比；12个概念页。
+- **执行**: 综合矩阵（22篇×系统/样本/设计/n/发现/局限/诚信 + 12概念维度映射）；局限频次统计（9类领域级局限）；矛盾清单（6对核心矛盾）；候选gap 5条；伪gap剔除 6条；五项真伪检验；确认gap 3条（G1高/G2高/G3中）；科学问题3条（H1/H2/H3）+设计骨架；Mermaid推理流程图。
+- **产出文件**: `~/workbuddy-workspace/demo/gap-trm/stage3.md` 全文报告。
+- **research-kb新增**: 
+  - wiki/gaps/: G1-AILD-Trm-antigen-vs-bystander.md · G2-liver-Trm-protective-pathogenic-switch.md · G3-AILD-Trm-zonal-hypoxia.md
+  - wiki/hypotheses/: H1-IL15-blockade-AILD-Trm.md · H2-zone3-hypoxia-Trm-cytotoxicity.md · H3-microenvironment-balance-Trm-role-switch.md
+  - 文献页反向链接更新：Zhou2024-IRG1-Itaconate-Trm-Apoptosis.md
+  - index.md 更新：Gap/假设页索引
+- **铁律**: 未修改技能源码；D4五步诚信检测含图片渲染目检；降权篇做敏感性说明；无隔离篇；无编造。

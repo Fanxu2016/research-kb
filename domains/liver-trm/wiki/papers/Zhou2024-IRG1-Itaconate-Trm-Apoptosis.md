@@ -63,4 +63,5 @@ IRG1/衣康酸通过抑制JAK3/STAT3激活、上调P53，抑制CD69+CD103+CD8+ T
 - *候选概念页（待用户确认）*: JAK3-STAT3-IRG1 / AIH-Trm-pathogenesis / itaconate-immunometabolism
 
 ## 反向链接（本文献局限催生的gap）
-- *待阶段3生成后回填* — IRG1/itaconate作为Trm负调控信号在AILD中的普适性与细胞特异性
+- [[G2-liver-Trm-protective-pathogenic-switch]] — IRG1/itaconate作为Trm负调控代谢信号参与保护/病理角色切换
+- [[H3-microenvironment-balance-Trm-role-switch]] — IL-15/TGF-β/IRG1-itaconate平衡假设

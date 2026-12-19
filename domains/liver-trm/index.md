@@ -67,3 +67,9 @@ find-research-gap-coldstart 技能阶段1精读综述入库（11篇，R6标未�
 
 ## Gap/假设页
 （阶段3生成）
+- [G1-AILD-Trm-antigen-vs-bystander](wiki/gaps/G1-AILD-Trm-antigen-vs-bystander.md) — AILD肝Trm活化：抗原驱动vs旁观者/微环境驱动（高置信）
+- [G2-liver-Trm-protective-pathogenic-switch](wiki/gaps/G2-liver-Trm-protective-pathogenic-switch.md) — 肝Trm保护/病理角色切换的决定因素（高置信）
+- [G3-AILD-Trm-zonal-hypoxia](wiki/gaps/G3-AILD-Trm-zonal-hypoxia.md) — 肝小叶氧梯度是否塑造AILD Trm空间分布（中置信）
+- [H1-IL15-blockade-AILD-Trm](wiki/hypotheses/H1-IL15-blockade-AILD-Trm.md) — 若Trm扩增为旁观者驱动，则IL-15阻断可减少Trm并改善AILD
+- [H2-zone3-hypoxia-Trm-cytotoxicity](wiki/hypotheses/H2-zone3-hypoxia-Trm-cytotoxicity.md) — 若氧梯度塑造Trm空间分布，则zone 3富集高细胞毒性Trm
+- [H3-microenvironment-balance-Trm-role-switch](wiki/hypotheses/H3-microenvironment-balance-Trm-role-switch.md) — 若微环境信号平衡决定Trm角色，则可重编程保护/病理表型
