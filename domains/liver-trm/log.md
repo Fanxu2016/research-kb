@@ -58,4 +58,5 @@
 - R4（Bartsch 2020）：同上，全文经 WebFetch 获取但未保存
 - R6（Christo 2024）：Annual Reviews Cloudflare 墙 → **2026-12-19已补：用户提交PDF，pdftotext提取全文精读**
 - R10（Dijkgraaf 2021）：同 R1/R4，WebFetch 获取未保存
-- D4（Zhou 2024, DOI:10.1007/s00018-024-05410-6）：Springer paywall，fulltext2/中HTML预览页非全文——**2026-12-19确认全文缺口**，仅摘要可用，未精读入库；stage2.md原标注"全文已获取"有误
+- D4（Zhou 2024, DOI:10.1007/s00018-024-05410-6）：Springer paywall，fulltext2/中HTML预览页非全文——~~2026-12-19确认全文缺口~~。
+- **2026-12-19更正**: 上述D4 DOI记录有误。实际深读清单D4为Zhou P et al. 2024 Apoptosis DOI:10.1007/s10495-024-01970-5，全文PDF已由用户提交至submitted/D4-Zhou2024.pdf；已跑integrity-check（可用）并精读入库，wiki/papers/Zhou2024-IRG1-Itaconate-Trm-Apoptosis.md已创建。原`10.1007/s00018-024-05410-6`是另一篇Zhou 2024 Cell Mol Life Sci，与深读清单无关。

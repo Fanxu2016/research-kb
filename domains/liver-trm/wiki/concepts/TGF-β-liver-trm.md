@@ -22,6 +22,7 @@ TGF-β是Trm分化的必需细胞因子，诱导CD103表达（Smad2/3+NFAT-1→I
 - 2026-12-19 | DOI:10.1038/s41467-023-41364-w | Barros 2023 Nat Commun **[可用·原创·跨器官]** | TGF-β+Treg提供CD8+ TRM分化环境（type-1 Treg为核心+TGFβ，type-3 Treg+TGFβ rescue）；TGFβ1-deficient Treg无法rescue TRM→TGF-β为Treg-TRM轴的关键mediator；TRM建立后维持不受Treg type影响
 - 2026-12-19 | DOI:10.1172/jci.insight.138970 | Hasan 2021 JCI Insight **[可用·原创]** | 低氧(2% O₂)+TGF-β1协同诱导人i-TRM（CD69+CD103+>5倍增加）；TGF-β1主诱导CD103（Smad2/3+NFAT-1→ITGAE），低氧主诱导CD69；TGF-β1 upregulate HIF1A+downregulate EGLN1/EGLN3/CITED2→TGF-β potentiate HIF activity→低氧+TGF-β协同的分子机制
 - 2026-12-19 | DOI:10.3390/biomedicines13122945 | Tian 2025 Biomedicines **[可用·综述]** | TGF-β→CD103+S1PR1/KLF2↓维持TRM；SSc中TRM→TGF-β secretion→fibroblast activation→fibrosis；TGF-β为跨风湿免疫病TRM分化+病理纤维化共同mediator
+- 2026-12-19 | DOI:10.1007/s10495-024-01970-5 | Zhou 2024 Apoptosis **[可用·原创]** | 体外以IL-15+TGF-β诱导CD8+ Trm（CD69+CD103+）；OI处理降低CD69+CD103+比例→TGF-β/IL-15诱导的Trm表型可被itaconate逆转；机制不直接作用于TGF-β受体，而经JAK3/STAT3/P53促凋亡（n=5-6，三次独立实验）
 
 ## 关系网络
 - 诱导[[CD69-CD103]]中的CD103表达

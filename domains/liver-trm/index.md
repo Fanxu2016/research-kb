@@ -45,7 +45,8 @@ find-research-gap-coldstart 技能阶段1精读综述入库（11篇，R6标未�
 - [Li2026-Trm-Transplant-InflammRegen](wiki/papers/Li2026-Trm-Transplant-InflammRegen.md) — TRM在器官移植：供者-受者动力学；CCR8 targeting→limit肝Trm（doi:10.1186/s41232-026-00422-8）**[可用·综述]**
 - [Tian2025-Trm-Rheumatoid-Biomedicines](wiki/papers/Tian2025-Trm-Rheumatoid-Biomedicines.md) — TRM在风湿免疫病："lesion memory"驱动复发；JAK/IL-15/TGF-β靶向（doi:10.3390/biomedicines13122945）**[可用·综述]**
 - [Lan2025-Epigenetic-Trm-FrontImmunol](wiki/papers/Lan2025-Epigenetic-Trm-FrontImmunol.md) — TRM表观遗传调控：染色质/DNA甲基化/组蛋白/ncRNA；KLF2 vs BATF（doi:10.3389/fimmu.2025.1605972）**[可用·综述]**
-- **D4 (Zhou 2024, DOI:10.1007/s00018-024-05410-6)** — 全文缺口：Springer paywall，仅HTML预览/摘要，未精读入库
+- [Zhou2024-IRG1-Itaconate-Trm-Apoptosis](wiki/papers/Zhou2024-IRG1-Itaconate-Trm-Apoptosis.md) — IRG1/衣康酸经JAK3/STAT3/P53抑制CD69+CD103+CD8+ Trm增殖并促凋亡，减轻ConA-AIH（doi:10.1007/s10495-024-01970-5）**[可用]**
+- ~~D4 错误记录已更正~~：此前曾误记为 DOI:10.1007/s00018-024-05410-6（Cell Mol Life Sci）并标为全文缺口；实际D4为Apoptosis DOI:10.1007/s10495-024-01970-5，全文已提交并精读入库
 
 ## 概念页
 - [Trm](wiki/concepts/Trm.md) — 组织驻留记忆T细胞，核心定义/标志/转录因子
