@@ -31,6 +31,14 @@ created: 2026-12-18
 - 2026-12-19 | DOI:10.1093/oxfimm/iqae006 | Iijima 2024 Oxford Open Immunol **[可用·综述]** | cognate vs non-cognate活化分流；cytokine combinations（IL-2/IL-7/IL-12/IL-15/IL-18）驱动bystander
 - 2026-12-19 | DOI:10.1002/mco2.70132 | Xu 2025 MedComm **[可用·综述]** | Trm分化common features + tissue-specific characteristics；保护vs自身免疫风险dual role
 - 2026-12-19 | DOI:10.1016/j.jare.2025.03.021 | Yan 2026 J Adv Res **[可用·综述·跨器官]** | 肠TrM空间异质性+年龄动态；TGF-β/IFN-β/IL-12发育信号（IFN-β/IL-12在肝Trm为明确gap）
+- 2026-12-19 | DOI:10.1038/s41467-023-41364-w | Barros 2023 Nat Commun **[可用·原创·跨器官]** | CD8+ TRM发育依赖感染类型匹配Treg（type-1 Treg为核心，type-3辅助）；type-2感染不诱导CD8+ TRM；TRM建立后维持原始免疫type；肺+肠+肝跨器官一致（Foxp3ΔTbx21/ΔRorγt敲除模型）
+- 2026-12-19 | DOI:10.1172/jci.insight.173489 | Kirchmeier 2024 JCI Insight **[可用·原创·跨器官]** | EBV感染在人源化小鼠NALT诱导CD69+CD103+ TRM（scRNA-seq: RUNX3/BHLHE40/PRDM1 up, KLF2/S1PR1 down）；低CD27+低Ki-67→IM-like感染中TRM功能受限无法控制局部病毒载量；TRM效率受炎症程度调控
+- 2026-12-19 | DOI:10.1186/s12964-025-02070-w | Park 2025 Cell Commun Signal **[可用·原创]** | HCC中两个TA-TRM亚群：CD69+ TRM（activation/cytotoxicity）vs CD103+ TRM（proliferation/high clonal diversity）；CD103+→CXCL13-CXCR3与Treg互作仅见于复发样本；核心基因risk score预测OS/RFS（TCGA n=286+ICGC n=142验证）
+- 2026-12-19 | DOI:10.1038/s41467-021-24734-0 | Koda 2021 Nat Commun **[可用·原创]** | NASH恢复期肝CD69+CD103-CD8+ Trm（IL-15维持）经CCR5招募HSC+FasL-Fas诱导HSC凋亡→纤维化resolution；parabiosis确认tissue residency；adoptive transfer RES Trm→MCD小鼠reduce纤维化；人NASH肝CD69+CD8+ Trm随纤维化stage增加
+- 2026-12-19 | DOI:10.3389/fmed.2026.1899423 | Mao 2026 Front Med **[可用·综述]** | "Spatial niche remodeling"框架——肝驻留免疫细胞（含TRM）衰老沿门脉-中央轴空间组织；zone 3低氧~5-7% O₂→senescence susceptibility；SASP impair Trm effector function；p53/p21/p16/Rb+mtDNA-cGAS-STING+H3K27me3
+- 2026-12-19 | DOI:10.1186/s41232-026-00422-8 | Li 2026 Inflamm Regen **[可用·综述]** | TRM在器官移植中既驱动排斥又调节局部免疫平衡；donor-derived TRM persist long-term in graft（>10yr）；recipient-derived可从circulating precursors分化；肝移植CD8+ TRM维持排斥（CCR8 targeting→limit TRM）
+- 2026-12-19 | DOI:10.3390/biomedicines13122945 | Tian 2025 Biomedicines **[可用·综述]** | TRM在风湿免疫病中作为"lesion memory"驱动复发（RA: synovium TRM persist in remission→CCL5 recruit→flare）；AIH中hepatic CD8+ TRM丰度与疾病严重度正相关（引用You2021）；JAK/IL-17/IL-23/IL-15/TGF-β为治疗靶点
+- 2026-12-19 | DOI:10.3389/fimmu.2025.1605972 | Lan 2025 Front Immunol **[可用·综述]** | TRM表观遗传调控：染色质landscape与循环T显著不同（CD69/Nr4a1 accessible，Klf2/S1pr1 inaccessible）；7,150 DARs跨组织差异→组织微环境shapes chromatin；KLF2 represses residency genes，BATF enhances TRM-accessible loci；Hobit/Blimp1 establish residency epigenome
 
 ## 关系网络
 - 上游信号：[[IL-15]]（存活/维持/旁观活化）、[[TGF-β-liver-trm]]（分化诱导/CD103）、TCR-MHC（抗原依赖）
@@ -48,3 +56,8 @@ created: 2026-12-18
 - **肝Trm retention机制**：LFA-1（Christo 2024）vs CD103-E-cadherin（D1/D2在AIH中CD103+扩增）——AILD中是否发生retention机制转换？
 - **Trm extreme longevity**（Pallett 2020: donor Trm >11年）→AILD中Trm持续驱动慢性炎症/纤维化的时间基础
 - **cognate antigen + IL-15 transpresentation non-redundant**（Tieu 2024肾移植）→AILD中Trm维持是否同样依赖？anti-CD122可行性？
+- **Trm保护vs病理切换**：Koda 2021证实NASH resolution期Trm经FasL-Fas+CCR5介导HSC凋亡（protective），而AIH/PBC中Trm驱动组织损伤（pathogenic）→同一细胞类型在不同肝病阶段/类型中切换保护/致病角色（B方向核心未决问题）
+- **TA-TRM亚群分化**（Park 2025 HCC）：CD69+ vs CD103+各有独特分子signature/trajectory/clonal特征→AILD中是否存在类似CD69+（pathogenic）vs CD103+（protective/resident）功能分化？
+- **"Lesion memory"框架**（Tian 2025）：RA中Trm persist in remission synovium→CCL5 recruit→flare→AIH复发是否由肝Trm persist→CCL5 recruit circulating effectors驱动？
+- **Trm衰老与功能失调**（Mao 2026）：SASP impair Trm effector function→AILD中aging/慢性炎症→senescent KC/LSEC的SASP是否重塑Trm活化阈值→病理性Trm持续活化？
+- **TRM表观遗传异常**（Lan 2025）：AILD中Trm病理扩增是否伴随Hobit/Blimp1/RUNX3 locus表观遗传重塑→therapeutic epigenetic targeting（DNMT/HDAC inhibitors）？

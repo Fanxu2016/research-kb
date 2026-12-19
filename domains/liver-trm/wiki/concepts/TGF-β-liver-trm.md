@@ -19,6 +19,9 @@ TGF-β是Trm分化的必需细胞因子，诱导CD103表达（Smad2/3+NFAT-1→I
 - 2026-12-19 | DOI:10.1002/hep.31739 | You 2021 Hepatology **[降权·原创]** | AIH肝内TGF-β在炎症细胞上表达升高（IHC n=24子集）；TGF-β-CD103边缘相关r=0.4088 p=0.0473（多重比较下脆弱）；E-cadherin广泛表达参与Trm定位。降权：子集选择未交代、多重未控
 - 2026-12-19 | DOI:10.1146/annurev-immunol-101320-020220 | Christo 2024 Annu Rev Immunol **[可用·综述]** | IL-15+TGF-β协同下调S1PR1/S1PR5→阻止Trm egress（分子机制扩展）
 - 2026-12-19 | DOI:10.1002/mco2.70838 | Ai 2026 MedComm **[可用·综述]** | hepatic tissues中TGF-β-deficient microenvironments→decreased CD103+CD69- Trm；Runx3→CD103 via TGF-β；TGF-β→CD103/CD49a/E-cadherin
+- 2026-12-19 | DOI:10.1038/s41467-023-41364-w | Barros 2023 Nat Commun **[可用·原创·跨器官]** | TGF-β+Treg提供CD8+ TRM分化环境（type-1 Treg为核心+TGFβ，type-3 Treg+TGFβ rescue）；TGFβ1-deficient Treg无法rescue TRM→TGF-β为Treg-TRM轴的关键mediator；TRM建立后维持不受Treg type影响
+- 2026-12-19 | DOI:10.1172/jci.insight.138970 | Hasan 2021 JCI Insight **[可用·原创]** | 低氧(2% O₂)+TGF-β1协同诱导人i-TRM（CD69+CD103+>5倍增加）；TGF-β1主诱导CD103（Smad2/3+NFAT-1→ITGAE），低氧主诱导CD69；TGF-β1 upregulate HIF1A+downregulate EGLN1/EGLN3/CITED2→TGF-β potentiate HIF activity→低氧+TGF-β协同的分子机制
+- 2026-12-19 | DOI:10.3390/biomedicines13122945 | Tian 2025 Biomedicines **[可用·综述]** | TGF-β→CD103+S1PR1/KLF2↓维持TRM；SSc中TRM→TGF-β secretion→fibroblast activation→fibrosis；TGF-β为跨风湿免疫病TRM分化+病理纤维化共同mediator
 
 ## 关系网络
 - 诱导[[CD69-CD103]]中的CD103表达
@@ -32,3 +35,6 @@ TGF-β是Trm分化的必需细胞因子，诱导CD103表达（Smad2/3+NFAT-1→I
 - **TGF-β-deficient microenvironments→CD103+CD69- Trm decrease**（Ai 2026综述）→AILD中肝微环境TGF-β信号的区域差异是否解释Trm空间分布？
 - IL-15+TGF-β协同下调S1PR1/S1PR5（Christo 2024）→AILD中该轴是否异常上调导致Trm过度retention
 - **概念合并候选**：immune-liver子库已有TGF-β概念页（NASH语境），本页为Trm语境。同一实体，提议晋升_shared/concepts/后合并，待用户确认（见log.md）。
+- **低氧+TGF-β1协同分子机制**（Hasan 2021）：TGF-β1 upregulate HIF1A + downregulate EGLN1/EGLN3/CITED2→TGF-β potentiate HIF activity→肝低氧微环境中TGF-β+HIF协同可能放大Trm分化（E方向核心假设）
+- **Treg-TGFβ-TRM轴**（Barros 2023）：type-1 Treg+TGFβ为核心，type-3 Treg+TGFβ辅助→AILD中Treg亚群失衡是否经TGFβ provision变化影响病理性Trm扩增？
+- **TGF-β在SSc中TRM→fibrosis**（Tian 2025）→AILD纤维化中Trm是否也经TGF-β secretion直接驱动fibroblast activation（非仅IL-15 pathway）？

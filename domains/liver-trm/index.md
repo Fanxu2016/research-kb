@@ -4,7 +4,7 @@
 
 ## 来源
 
-find-research-gap-coldstart 技能阶段1精读综述入库（11篇，R6标未精读）；阶段2深读清单批量入库（13篇全文，2026-12-19）。阶段2补完后文献总计24篇（11综述+13全文），R6补全文精读。
+find-research-gap-coldstart 技能阶段1精读综述入库（11篇，R6标未精读）；阶段2深读清单批量入库（13篇全文，2026-12-19）；阶段2剩余10篇入库（9篇全文精读+1篇全文缺口D4，2026-12-19）。阶段2补完后文献总计33篇（11综述+22全文精读），D4全文缺口如实报告。
 
 ## 文献页
 
@@ -34,6 +34,18 @@ find-research-gap-coldstart 技能阶段1精读综述入库（11篇，R6标未�
 - [Cheon2023-TRM-Lung-Pathogenic](wiki/papers/Cheon2023-TRM-Lung-Pathogenic.md) — 肺Trm分区/发育信号/病理亚群T_RM1 vs T_RM2（doi:10.1111/imr.13201）
 - [Dijkgraaf2021-TRM-Formation](wiki/papers/Dijkgraaf2021-TRM-Formation.md) — Trm形成：早期信号/tissue-derived factors/标记局限性（doi:10.1101/cshperspect.a038117）
 - [Xie2025-TRM-Diseases-Therapeutic](wiki/papers/Xie2025-TRM-Diseases-Therapeutic.md) — Trm疾病与治疗策略：标志系统表/治疗策略/挑战（doi:10.1002/mco2.70053）
+
+### 阶段2剩余深读入库（2026-12-19）
+- [Barros2023-Trm-Treg-NatCommun](wiki/papers/Barros2023-Trm-Treg-NatCommun.md) — CD8+ TRM发育依赖感染类型匹配Treg（type-1为核心，type-3辅助）；跨器官一致（doi:10.1038/s41467-023-41364-w）**[可用·跨器官]**
+- [Kirchmeier2024-EBV-Trm-JCIInsight](wiki/papers/Kirchmeier2024-EBV-Trm-JCIInsight.md) — EBV诱导NALT CD69+CD103+ TRM；低CD27+低增殖→功能受限（doi:10.1172/jci.insight.173489）**[可用·跨器官]**
+- [Hasan2021-Hypoxia-Trm-JCIInsight](wiki/papers/Hasan2021-Hypoxia-Trm-JCIInsight.md) — 低氧+TGF-β1协同诱导人i-TRM；HIF PHD inhibitor FG-4592部分重现（doi:10.1172/jci.insight.138970）**[可用]**
+- [Park2025-HCC-Trm-CCS](wiki/papers/Park2025-HCC-Trm-CCS.md) — HCC两个TA-TRM亚群（CD69+ vs CD103+）；CXCL13-CXCR3与Treg→复发（doi:10.1186/s12964-025-02070-w）**[可用]**
+- [Koda2021-Trm-Fibrosis-NatCommun](wiki/papers/Koda2021-Trm-Fibrosis-NatCommun.md) — NASH恢复期CD69+CD103-CD8+ Trm经CCR5+FasL-Fas→HSC凋亡→纤维化resolution（doi:10.1038/s41467-021-24734-0）**[可用]**
+- [Mao2026-SpatialNiche-LiverImmune-FrontMed](wiki/papers/Mao2026-SpatialNiche-LiverImmune-FrontMed.md) — "Spatial niche remodeling"框架：肝驻留免疫衰老沿门脉-中央轴（doi:10.3389/fmed.2026.1899423）**[可用·综述]**
+- [Li2026-Trm-Transplant-InflammRegen](wiki/papers/Li2026-Trm-Transplant-InflammRegen.md) — TRM在器官移植：供者-受者动力学；CCR8 targeting→limit肝Trm（doi:10.1186/s41232-026-00422-8）**[可用·综述]**
+- [Tian2025-Trm-Rheumatoid-Biomedicines](wiki/papers/Tian2025-Trm-Rheumatoid-Biomedicines.md) — TRM在风湿免疫病："lesion memory"驱动复发；JAK/IL-15/TGF-β靶向（doi:10.3390/biomedicines13122945）**[可用·综述]**
+- [Lan2025-Epigenetic-Trm-FrontImmunol](wiki/papers/Lan2025-Epigenetic-Trm-FrontImmunol.md) — TRM表观遗传调控：染色质/DNA甲基化/组蛋白/ncRNA；KLF2 vs BATF（doi:10.3389/fimmu.2025.1605972）**[可用·综述]**
+- **D4 (Zhou 2024, DOI:10.1007/s00018-024-05410-6)** — 全文缺口：Springer paywall，仅HTML预览/摘要，未精读入库
 
 ## 概念页
 - [Trm](wiki/concepts/Trm.md) — 组织驻留记忆T细胞，核心定义/标志/转录因子

@@ -23,6 +23,9 @@ created: 2026-12-18
 - 2026-12-19 | DOI:10.1002/mco2.70132 | Xu 2025 MedComm **[可用·综述]** | TCR affinity/costimulation/cytokines（TGF-β/IL-15/IL-7/Notch）imprint Trm fate；跨组织shared core（CD69/CD103/CD49a/CXCR6/Hobit/Blimp1/Runx3）+ tissue-specific markers
 - 2026-12-19 | DOI:10.1126/sciimmunol.add8454 | Tieu 2024 Sci Immunol **[可用·原创]** | Nur77-GFP TCR信号报告：CD103+ graft T cells富集持续TCR信号→转录因子与TCR信号活性的关联（跨器官）
 - 2026-12-19 | DOI:10.1073/pnas.2323052121 | Kalinoski 2024 PNAS **[可用·原创·跨器官]** | 心脏Trm转录：Runx3 up, S1pr5 low/nondetectable→跨组织保守的驻留转录程序
+- 2026-12-19 | DOI:10.1038/s41467-023-41364-w | Barros 2023 Nat Commun **[可用·原创·跨器官]** | CD8+ TRM建立后维持原始免疫type特征不受Treg type影响→转录因子驱动的TRM identity stabilization；TGF-β+Treg提供分化环境但TRM核心转录程序自主维持
+- 2026-12-19 | DOI:10.1172/jci.insight.173489 | Kirchmeier 2024 JCI Insight **[可用·原创·跨器官]** | scRNA-seq确认NALT TRM upregulate RUNX3/BHLHE40/PRDM1(BLIMP1)→bona fide TRM transcriptome；人扁桃体TRM高表达BLIMP1/CCL5/granzyme B；RUNX3/BHLHE40为TRM核心转录因子（跨组织保守）
+- 2026-12-19 | DOI:10.3389/fimmu.2025.1605972 | Lan 2025 Front Immunol **[可用·综述]** | TRM表观遗传调控：RUNX3/BATF/IRF4/BHLHE40 as epigenetic regulators；Hobit/Blimp1 establish residency epigenome（H3K27ac/H3K4me3 at CD69/Itgae/Runx3 promoters，H3K27me3 at recirculation genes）；KLF2 represses residency genes，BATF enhances TRM-accessible loci；跨组织7,150 DARs→组织微环境shapes chromatin
 
 ## 关系网络
 - 驱动[[Trm]]分化与驻留
@@ -36,3 +39,6 @@ created: 2026-12-18
 - **Bhlhe40→mitochondrial metabolism/effector function**（Ai 2026）→新转录因子角色在肝Trm中待验证
 - **T-bet调控Hobit**（Ai 2026）→上游调控层级在AILD中是否可靶向
 - **持续TCR信号与转录因子活性关联**（Tieu 2024: CD103+富集Nur77-GFP）→AILD中cognate antigen持续信号如何影响Hobit/Blimp1/Runx3表达动态
+- **BHLHE40为TRM核心转录因子**（Kirchmeier 2024 scRNA-seq + Lan 2025表观遗传）→BHLHE40→mitochondrial metabolism/effector function（Ai 2026），在肝Trm中角色待验证
+- **BATF enhances TRM-accessible loci**（Lan 2025）→BATF为TRM表观遗传新调控因子，AILD中是否可靶向？
+- **Hobit/Blimp1 establish residency epigenome**（Lan 2025: H3K27ac/H3K4me3 at TRM promoters + H3K27me3 at recirculation genes）→AILD中Trm病理扩增是否伴随表观遗传重塑→therapeutic epigenetic targeting（DNMT/HDAC inhibitors）？

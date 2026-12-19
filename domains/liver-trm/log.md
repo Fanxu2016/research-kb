@@ -26,6 +26,22 @@
 - **元数据**: 全部以DOI注册信息为准（Crossref核实）；缺失留空
 - **降权处理**: D1/D2/D3结论在概念页中标[降权]标注，仅作支持性证据；机制链标注"待独立复现"
 
+### 2026-12-19 — find-research-gap-coldstart 阶段2剩余10篇入库（9篇全文+1篇缺口）
+- **来源**: 阶段2深读清单剩余10篇（D4/D7/D8/D10/D13/D14/R12/R13/R15/R16），全文在 ~/workbuddy-workspace/demo/gap-trm/fulltext2/
+- **操作**: 9篇全文精读入库 + D4全文缺口如实报告
+  - raw 文件归位：9个新目录（Barros2023/Kirchmeier2024/Hasan2021/Park2025/Koda2021/Mao2026/Li2026/Tian2025/Lan2025），9篇PDF经pdftotext -layout提取fulltext.txt
+  - 文献页：9篇新wiki/papers/文献页（六问框架精读要点+诚信分级+批判+概念链接+Lego-brick）
+  - 概念页：12个概念页全部追加证据条目（每条带DOI+诚信分级标注[可用/可用·综述]+原创/综述标记）；关系网络与分歧待核实更新
+  - index.md 更新：新增"阶段2剩余深读入库"节（9篇列表含诚信分级标注 + D4缺口声明）
+- **诚信分级**: 9篇全部跑integrity-check模块
+  - 可用·原创（5篇）: D7(Barros)/D8(Kirchmeier)/D10(Hasan)/D13(Park)/D14(Koda)
+  - 可用·综述（4篇）: R12(Mao)/R13(Li)/R15(Tian)/R16(Lan)
+  - 全文缺口: D4(Zhou 2024) — Springer paywall，fulltext2/Zhou2024文件为HTML预览页含`<meta name="access" content="No">`+"log in via an institution"标记，仅摘要可用，未精读入库
+- **D4处理**: stage2.md原标注"全文已获取 HTML(txt)"有误——实际为Springer paywall预览页。按铁律"缺哪篇如实报告不许摘要冒充"，D4不创建wiki/papers/页，在index.md/stage2-remaining10.md中如实报告为全文缺口
+- **D6移出确认**: D6(Kalinoski 2024, 心脏Trm)在阶段2补完批次中已建议移出B/E深读清单（22→21篇），本批次确认——D6页面作为跨器官类比保留在子库中，但不计入21篇核心清单
+- **元数据**: 全部以DOI注册信息为准（Crossref核实+PubPeer检索，均无retraction/comment）
+- **跨器官标注**: D7(肺+肠+肝)/D8(NALT)标注为跨器官类比证据；R12/R13/R15/R16为综述含跨器官整合
+
 ## 待确认
 
 ### 概念合并候选（延续阶段1）
@@ -42,3 +58,4 @@
 - R4（Bartsch 2020）：同上，全文经 WebFetch 获取但未保存
 - R6（Christo 2024）：Annual Reviews Cloudflare 墙 → **2026-12-19已补：用户提交PDF，pdftotext提取全文精读**
 - R10（Dijkgraaf 2021）：同 R1/R4，WebFetch 获取未保存
+- D4（Zhou 2024, DOI:10.1007/s00018-024-05410-6）：Springer paywall，fulltext2/中HTML预览页非全文——**2026-12-19确认全文缺口**，仅摘要可用，未精读入库；stage2.md原标注"全文已获取"有误

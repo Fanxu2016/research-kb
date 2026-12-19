@@ -20,6 +20,11 @@ Trm的旁观者活化指非抗原依赖性活化——由细胞因子（IL-15/IL
 - 2026-12-19 | DOI:10.1126/sciimmunol.add8454 | Tieu 2024 Sci Immunol **[可用·原创]** | cognate antigen缺失→Trm显著减少（day 56）；TCR affinity调变影响Trm数量→cognate antigen在Trm维持中non-redundant（跨器官，肾移植）
 - 2026-12-19 | DOI:10.1146/annurev-immunol-101320-020220 | Christo 2024 Annu Rev Immunol **[可用·综述]** | IL-12/IL-18 cytokine combinations驱动Trm非抗原依赖活化；肝中IL-15活化非肝向性病毒特异性Trm致肝损伤
 - 2026-12-19 | DOI:10.1073/pnas.2323052121 | Kalinoski 2024 PNAS **[可用·原创·跨器官]** | 心脏Trm "two-hit"模型：损伤→Trm募集→checkpoint激活→病理（αPD-1→ICI-myocarditis）；类比肝Trm病理活化（无肝数据）
+- 2026-12-19 | DOI:10.1038/s41467-023-41364-w | Barros 2023 Nat Commun **[可用·原创·跨器官]** | CD8+ TRM形成predominantly during type-1 responses；type-2感染中CD8+ T极少招募无TRM→感染/免疫type决定TRM生成（非cognate antigen per se）；TRM建立后维持原始type→"bystander context"（type-1/type-3环境）影响TRM quality
+- 2026-12-19 | DOI:10.1172/jci.insight.173489 | Kirchmeier 2024 JCI Insight **[可用·原创·跨器官]** | IM-like high inflammatory infection中TRM生成但功能受限（低CD27+低Ki-67）→炎症程度negatively regulate TRM efficiency；低dose感染中TRM更efficient→炎症微环境影响TRM功能而非分化
+- 2026-12-19 | DOI:10.1038/s41467-021-24734-0 | Koda 2021 Nat Commun **[可用·原创]** | NASH恢复期Trm经FasL-Fas+Perforin/Granzyme诱导HSC凋亡（MHC-I非依赖的cytotoxicity）+CCR5 chemotaxis→Trm protective bystander-like effector function（非cognate antigen-driven HSC killing）
+- 2026-12-19 | DOI:10.3389/fmed.2026.1899423 | Mao 2026 Front Med **[可用·综述]** | 肝驻留免疫细胞衰老→SASP secrotome重塑communication network→SASP impair Trm effector function→senescent KC/LSEC的SASP可能改变Trm活化阈值（paracrine bystander effect）
+- 2026-12-19 | DOI:10.3390/biomedicines13122945 | Tian 2025 Biomedicines **[可用·综述]** | RA synovium TRM persist in remission→CCL5 recruit circulating effectors→flare（"lesion memory"驱动bystander recruitment）；JAK inhibitors阻断IL-15/IL-7 signaling→Trm depletion；治疗策略含disrupt CD69-S1PR1/CD103-E-cadherin
 
 ## 关系网络
 - [[IL-15]]驱动的病理活化
@@ -33,3 +38,7 @@ Trm的旁观者活化指非抗原依赖性活化——由细胞因子（IL-15/IL
 - P2RX7在肝Trm中的双重角色如何决定活化vs凋亡结局
 - **acetate+IL-15协同**（Zhong 2026）→AILD中代谢产物+细胞因子组合驱动bystander的可能机制
 - **non-cognate活化是否需低level TCR signaling**（Iijima 2024: controversial）→完全antigen-independent的证据仍待明确
+- **炎症程度negatively regulate TRM efficiency**（Kirchmeier 2024: IM-like高炎症→TRM功能受限）→AILD急性期高炎症中Trm功能是否类似受限？缓解期Trm regain功能但持续病理活化？
+- **Trm protective bystander: HSC凋亡**（Koda 2021: NASH resolution Trm经FasL-Fas+CCR5 killing HSC，非cognate antigen）→AILD中Trm是否也经bystander pathway介导HSC/肝细胞凋亡（而非仅IL-15驱动自身攻击）？
+- **SASP→Trm活化阈值重塑**（Mao 2026）→senescent KC/LSEC的SASP作为bystander信号改变Trm活化阈值→慢性肝病中aging+senescence驱动Trm病理持续活化
+- **"Lesion memory"→CCL5 recruit→flare**（Tian 2025 RA模型）→AIH复发是否由肝Trm persist→CCL5 bystander recruit circulating effectors驱动？
